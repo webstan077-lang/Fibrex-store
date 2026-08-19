@@ -1,0 +1,6 @@
+{
+  "name": "Firbre X Store",
+  "description": "High-energy e-commerce shopping platform featuring lightning deals, clearance sales, trending categories, interactive cart, and buyer protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
